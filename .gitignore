@@ -1,0 +1,39 @@
+# Unity (projeto em unity-app/VR/)
+unity-app/VR/[Ll]ibrary/
+unity-app/VR/[Tt]emp/
+unity-app/VR/[Oo]bj/
+unity-app/VR/[Bb]uild/
+unity-app/VR/[Bb]uilds/
+unity-app/VR/[Ll]ogs/
+unity-app/VR/[Uu]ser[Ss]ettings/
+unity-app/VR/*.csproj
+unity-app/VR/*.unityproj
+unity-app/VR/*.sln
+unity-app/VR/*.suo
+unity-app/VR/*.user
+unity-app/VR/*.userprefs
+unity-app/VR/*.pidb
+unity-app/VR/*.booproj
+unity-app/VR/*.svd
+unity-app/VR/*.pdb
+unity-app/VR/*.mdb
+unity-app/VR/*.opendb
+unity-app/VR/*.VC.db
+unity-app/VR/.vs/
+unity-app/VR/*.apk
+unity-app/VR/*.aab
+unity-app/VR/*.app
+unity-app/VR/mono_crash.*
+
+# Build iOS/Xcode (gerado localmente; não versionar)
+build/
+
+# GLB grande em quarentena (cópia ativa fica em StreamingAssets/Maas/)
+unity-app/VR/Assets/ImportedModels/new_york_city.glb
+unity-app/VR/Assets/ImportedModels/*.glb.off
+unity-app/VR/Assets/StreamingAssets/**/*.glb.off
+
+# Blender / OS
+.DS_Store
+*.blend1
+*.blend2

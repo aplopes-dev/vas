@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30120450c0416409791a4887fa6e4f7b, type: 3}
+  m_Name: FinanceiroCarPlacement
+  m_EditorClassIdentifier: Assembly-CSharp::FinanceiroCarPlacement
+  targetLengthMeters: 2.35
+  uniformScale: 1
+  useManualOrientation: 0
+  localEulerAngles: {x: -90, y: 180, z: 0}
+  localPosition: {x: 0, y: 0, z: 0}
+  gazeLocalCenter: {x: 0, y: 0.34768623, z: 0.00000011920929}
+  gazeSize: {x: 1.1117059, y: 0.77537245, z: 2.47}

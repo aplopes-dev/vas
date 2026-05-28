@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80a3564f1a79749f38e5a20a08810ba4, type: 3}
+  m_Name: maas_conjugal
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioDefinition
+  scenarioId: maas_conjugal
+  displayName: Conjugal
+  areaCode: 03
+  accentColor: {r: 0.95, g: 0.38, b: 0.55, a: 1}
+  description: "Rela\xE7\xE3o de cumplicidade, amor e harmonia com o parceiro(a)."
+  sceneName: MaasVrScene
+  thumbnail: {fileID: 21300000, guid: d57b5413ee3cd47afbfb3b5552cc4336, type: 3}

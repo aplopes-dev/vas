@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80a3564f1a79749f38e5a20a08810ba4, type: 3}
+  m_Name: maas_filhos
+  m_EditorClassIdentifier: Assembly-CSharp::ScenarioDefinition
+  scenarioId: maas_filhos
+  displayName: Filhos
+  areaCode: 04
+  accentColor: {r: 0.98, g: 0.82, b: 0.35, a: 1}
+  description: "Qualidade do tempo, educa\xE7\xE3o e conex\xE3o com os filhos."
+  sceneName: MaasVrScene
+  thumbnail: {fileID: 21300000, guid: 2cdfaa3ec616743a996d06ad083a5bbb, type: 3}
