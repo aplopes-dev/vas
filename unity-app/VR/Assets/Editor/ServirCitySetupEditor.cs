@@ -107,8 +107,11 @@ public static class ServirCitySetupEditor
             }
         }
 
-        SetupFromGlb(glbPath);
+        RunSetupFromGlb(glbPath);
     }
+
+    /// <summary>Entrada para bake automático e menus (não bloqueia compilação).</summary>
+    public static void RunSetupFromGlb(string glbPath) => SetupFromGlb(glbPath);
 
     /// <summary>Caminho relativo ao projeto do GLB no disco (importado ou em quarentena).</summary>
     public static string FindCityGlbSourcePath()
@@ -257,6 +260,58 @@ public static class ServirCitySetupEditor
 
         EditorUtility.CopySerialized(placement, res);
         EditorUtility.SetDirty(res);
+    }
+
+    /// <summary>
+    /// Batch/CI: <c>-batchmode -quit -executeMethod ServirCitySetupEditor.BatchSetupServirCityAndQuit</c>
+    /// </summary>
+    public static void BatchSetupServirCityAndQuit()
+    {
+        var glbPath = FindCityGlbSourcePath();
+        if (string.IsNullOrEmpty(glbPath))
+        {
+            Debug.LogError("[ServirCity] GLB não encontrado para bake em batch.");
+            EditorApplication.Exit(1);
+            return;
+        }
+
+        if (IsUnityGlbImporterPath(glbPath))
+            ServirCityGlbQuarantine.QuarantineAndMirrorToStreaming(glbPath);
+
+        glbPath = FindCityGlbSourcePath();
+        var finished = false;
+        var exitCode = 1;
+
+        ServirCityGlbDirectBake.BeginBake(glbPath, (ok, source) =>
+        {
+            try
+            {
+                if (ok && source != null)
+                {
+                    SavePrefabFromBake(glbPath, source);
+                    exitCode = 0;
+                }
+                else
+                {
+                    Debug.LogError("[ServirCity] Bake em batch falhou.");
+                }
+            }
+            finally
+            {
+                finished = true;
+            }
+        });
+
+        EditorApplication.update += PumpBatchBake;
+
+        void PumpBatchBake()
+        {
+            if (!finished)
+                return;
+
+            EditorApplication.update -= PumpBatchBake;
+            EditorApplication.Exit(exitCode);
+        }
     }
 
     static bool IsUnityGlbImporterPath(string path)

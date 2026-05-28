@@ -40,3 +40,13 @@ Se no **iPhone** a app **não** mostrar os **dois olhos** (ecrã partido para o 
 5. Fases de script Xcode “sem outputs”: pode marcar **“Based on dependency analysis”** desligado nessa fase ou definir ficheiros de saída — é cosmético para o build.
 
 **Nota:** Não edite manualmente `build/Classes/*.mm` para corrigir deprecações: o próximo **Build** do Unity sobrescreve.
+
+## Cenário Servir (NYC)
+
+O GLB está em `Assets/StreamingAssets/Maas/new_york_city.glb`. O prefab `ServirNewYorkCity` em `Assets/Resources/` é gerado no Editor:
+
+- **Automático:** ao abrir o projeto, se o prefab não existir (pode demorar 1–3 min).
+- **Manual:** **Tools → VR → Setup Servir NYC City GLB…**
+- **Linha de comando** (Unity fechado): `./tools/bake-servir-nyc.sh`
+
+Depois de gerar o prefab, faça commit de `ServirNewYorkCity.prefab` e `.meta` em `Assets/Prefabs/` e `Assets/Resources/`.

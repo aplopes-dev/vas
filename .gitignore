@@ -33,6 +33,9 @@ unity-app/VR/Assets/ImportedModels/new_york_city.glb
 unity-app/VR/Assets/ImportedModels/*.glb.off
 unity-app/VR/Assets/StreamingAssets/**/*.glb.off
 
+# Logs locais (bake Unity)
+unity-servir-bake*.log
+
 # Blender / OS
 .DS_Store
 *.blend1

@@ -139,6 +139,7 @@ public static class IOSGameControllerMotionBuildPatch
             }
         }
 
+#if UNITY_IOS
         if (PatchInfoPlistIos(pathToBuiltProject))
             changedAny = true;
 
@@ -147,6 +148,7 @@ public static class IOSGameControllerMotionBuildPatch
 
         if (StripStaleAiInferenceFromXcodeProject(pathToBuiltProject))
             changedAny = true;
+#endif
 
         if (changedAny)
             Debug.Log("[IOSGameControllerMotionBuildPatch] Patches nativos iOS aplicados em " + pathToBuiltProject);

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ee108dc4e3fb4f37b04cf635f2a59ab, type: 3}
+  m_Name: ServirCityPlacement
+  m_EditorClassIdentifier: Assembly-CSharp::ServirCityPlacement
+  targetHorizontalMeters: 72
+  uniformScale: 1
+  useManualOrientation: 0
+  localEulerAngles: {x: -90, y: 0, z: 0}
+  additionalYawDegrees: 0
+  spawnOffsetFromCenterX: -18
+  spawnOffsetFromCenterZ: 6
+  gazeLocalCenter: {x: 0, y: 0, z: 0}
+  gazeSize: {x: 12, y: 8, z: 12}
