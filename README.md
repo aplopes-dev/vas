@@ -15,7 +15,6 @@ vr-ios-cardboard/
 │   ├── exports/
 │   └── textures/
 ├── unity-app/
-├── AGENTS.md
 └── README.md
 ```
 
